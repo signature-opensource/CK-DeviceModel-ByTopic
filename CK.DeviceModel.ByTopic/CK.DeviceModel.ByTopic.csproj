@@ -3,8 +3,8 @@
     <TargetFramework>net10.0</TargetFramework>
   </PropertyGroup>
   <ItemGroup>
-    <PackageReference Include="CK.Cris" Version="3.0.1-0.configurator.2" />
-    <PackageReference Include="CK.Cris.DeviceModel" Version="17.0.1-0.configurator.2" />
+    <PackageReference Include="CK.Cris" Version="3.0.1-0.configurator.2.ci.15" />
+    <PackageReference Include="CK.Cris.DeviceModel" Version="17.0.1-0.configurator.2.ci.11" />
   </ItemGroup>
   <ItemGroup>
     <ProjectReference Include="..\CK.IO.DeviceModel.ByTopic\CK.IO.DeviceModel.ByTopic.csproj" />
