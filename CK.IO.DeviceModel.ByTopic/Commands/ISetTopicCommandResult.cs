@@ -5,6 +5,6 @@ namespace CK.IO.DeviceModel.ByTopic;
 /// <summary>
 /// Base command result for <see cref="ISetTopicColorCommand"/> and <see cref="ISetTopicMultiColorCommand"/> commands.
 /// </summary>
-public interface ISetTopicCommandResult : IStandardResultPart
+public partial interface ISetTopicCommandResult : IStandardResultPart
 {
 }
